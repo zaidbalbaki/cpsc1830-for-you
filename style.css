@@ -1,0 +1,355 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --background: #0a0a0a;
+    --surface: #181818;
+    --text: #ffffff;
+    --muted: #a1a1aa;
+    --pink: #fe2c55;
+    --cyan: #25f4ee;
+}
+
+html, body {
+    height: 100%;
+    overflow: hidden;
+    background: var(--background);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+button {
+    font: inherit;
+    color: white;
+    cursor: pointer;
+    border: none;
+    background: transparent;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 24px;
+    background: #0a0a0a;
+    border-bottom: 1px solid #252525;
+    z-index: 100;
+}
+
+header div {
+    text-align: center;
+}
+
+header small {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--muted);
+}
+
+header h1 {
+    font-size: 29px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+header h1 span {
+    color: var(--pink);
+    text-shadow: -2px 0 var(--cyan);
+}
+
+#menu {
+    font-size: 26px;
+}
+
+#about {
+    font-size: 13px;
+    border: 1px solid #444;
+    padding: 8px 14px;
+    border-radius: 20px;
+}
+
+#feed {
+    position: fixed;
+    top: 80px;
+    bottom: 55px;
+    width: 100%;
+    overflow-y: auto;
+    scroll-snap-type: y mandatory;
+    scrollbar-width: none;
+    overscroll-behavior: contain;
+}
+
+#feed::-webkit-scrollbar {
+    display: none;
+}
+
+.post {
+    min-height: 100%;
+    height: 100%;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 16px;
+    overflow-y: auto;
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+    height: 55%;
+    min-height: 180px;
+    background: #111;
+    border: 1px solid #252525;
+    border-radius: 16px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.video-container iframe,
+.video-container video {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+.description {
+    width: 100%;
+    max-width: 500px;
+    padding: 4px 8px 12px;
+}
+
+.lecture-label {
+    color: var(--cyan);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 7px;
+}
+
+.description h2 {
+    font-size: 23px;
+    line-height: 1.2;
+    margin-bottom: 10px;
+    letter-spacing: -0.5px;
+}
+
+.description p {
+    font-size: 14px;
+    line-height: 1.55;
+    color: #dedede;
+    margin-bottom: 10px;
+}
+
+.description strong {
+    color: white;
+}
+
+.question {
+    background: #181818;
+    border-left: 3px solid var(--pink);
+    padding: 12px;
+    border-radius: 0 8px 8px 0;
+    margin-top: 8px;
+}
+
+.hashtags {
+    color: var(--cyan);
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.source-link {
+    display: inline-block;
+    font-size: 11px;
+    color: var(--muted);
+    text-decoration: none;
+    margin-top: 8px;
+}
+
+.source-link:hover {
+    color: white;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 55px;
+    background: #0a0a0a;
+    border-top: 1px solid #252525;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    z-index: 100;
+}
+
+footer button {
+    font-size: 22px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #202020;
+}
+
+footer button:hover {
+    background: var(--pink);
+}
+
+#progress {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: var(--muted);
+}
+
+#lectures {
+    position: fixed;
+    top: 80px;
+    bottom: 55px;
+    left: 0;
+    width: 340px;
+    max-width: 90vw;
+    overflow-y: auto;
+    background: #151515;
+    border-right: 1px solid #333;
+    padding: 16px;
+    z-index: 200;
+    box-shadow: 10px 0 40px #0008;
+}
+
+#lectures button {
+    display: block;
+    width: 100%;
+    text-align: left;
+    padding: 15px 12px;
+    border-bottom: 1px solid #292929;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+#lectures button:hover,
+#lectures button.active {
+    background: #252525;
+    color: var(--cyan);
+}
+
+dialog {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 460px;
+    padding: 28px;
+    background: #181818;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 20px;
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+dialog h2 {
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+dialog p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #ccc;
+    margin-bottom: 16px;
+}
+
+dialog button {
+    width: 100%;
+    background: var(--pink);
+    border-radius: 10px;
+    padding: 12px;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid var(--cyan);
+    outline-offset: 4px;
+}
+
+@media (min-width: 900px) {
+    .post {
+        flex-direction: row;
+        gap: 40px;
+        padding: 30px;
+    }
+
+    .video-container {
+        height: 95%;
+        max-height: 720px;
+        width: 360px;
+    }
+
+    .description {
+        max-width: 380px;
+    }
+
+    .description h2 {
+        font-size: 32px;
+    }
+
+    .description p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 10px 14px;
+    }
+
+    header small {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .post {
+        padding: 10px;
+        justify-content: flex-start;
+    }
+
+    .video-container {
+        height: 52%;
+    }
+
+    .description h2 {
+        font-size: 20px;
+    }
+
+    .description p {
+        font-size: 13px;
+    }
+}
