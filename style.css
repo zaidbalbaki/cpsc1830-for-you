@@ -336,13 +336,24 @@ a:focus-visible {
         font-size: 25px;
     }
 
+    #feed {
+        scroll-snap-type: y proximity;
+        -webkit-overflow-scrolling: touch;
+        touch-action: pan-y;
+    }
+
     .post {
         padding: 10px;
         justify-content: flex-start;
+        height: auto;
+        min-height: 100%;
+        overflow: visible;
+        scroll-snap-stop: normal;
     }
 
     .video-container {
-        height: 52%;
+        height: 42vh;
+        min-height: 200px;
     }
 
     .description h2 {
