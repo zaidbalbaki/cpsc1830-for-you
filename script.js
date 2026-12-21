@@ -2,7 +2,7 @@
 const lectures = [
     {
         lecture: "Attention Span Wars",
-        title: "Is your attention span cooked? 💀",
+        title: "Is your attention span cooked?",
         platform: "youtube",
         video: "msl2261rOew",
         connection: "This video combines Family Guy, Subway Surfers, and satisfying sand content to keep viewers constantly stimulated. It reflects our discussion of brainrot, the attention economy, and how digital content competes for our attention.",
@@ -11,7 +11,7 @@ const lectures = [
     },
     {
         lecture: "The Past and Future of Cyberlaw",
-        title: "Who actually controls the internet? 🌐",
+        title: "Who actually controls the internet?",
         platform: "tiktok",
         video: "7460230542710148394",
         source: "https://www.tiktok.com/@emilyesenn/video/7460230542710148394",
@@ -21,7 +21,7 @@ const lectures = [
     },
     {
         lecture: "The Past and Future of Cyberspace",
-        title: "Is your AI agent committing a crime? 🤖",
+        title: "Is your AI agent committing a crime?",
         platform: "youtube",
         video: "7KXNHfkW9ms",
         connection: "Amazon's legal dispute with Perplexity over its AI browser, Comet, raises questions about unauthorized access under the Computer Fraud and Abuse Act (CFAA). As AI agents begin performing tasks on our behalf, the boundaries of authorized access become increasingly complicated.",
@@ -30,7 +30,7 @@ const lectures = [
     },
     {
         lecture: "What Is Law?",
-        title: "Legal doesn't always mean right ⚖️",
+        title: "Legal doesn't always mean right",
         platform: "youtube",
         video: "2dBBdwN9ggA",
         connection: "The trolley problem illustrates the distinction between law and morality. Legal rules do not necessarily produce the most ethical outcome, particularly when technologies such as autonomous vehicles must make decisions involving competing moral considerations.",
@@ -48,7 +48,7 @@ const lectures = [
     },
     {
         lecture: "Introduction to Digital Copyright",
-        title: "Who owns that sound? 🎵",
+        title: "Who owns that sound?",
         platform: "youtube",
         video: "1KsHcgiMUVc",
         connection: "The removal of music from TikTok demonstrates how access to digital content depends on copyright ownership and licensing agreements. Users may create their own videos without owning the music incorporated into them.",
@@ -57,7 +57,7 @@ const lectures = [
     },
     {
         lecture: "Fair Use and the DMCA",
-        title: "Your video has been removed 🚫",
+        title: "Your video has been removed",
         platform: "youtube",
         video: "90cpEqr5LOw",
         connection: "YouTube's copyright strike system illustrates how platforms implement copyright law. The DMCA gives platforms incentives to respond to takedown notices, but creators may find their content removed even when they believe it qualifies as fair use.",
@@ -102,7 +102,7 @@ const lectures = [
     },
     {
         lecture: "DRM and Anti-circumvention",
-        title: "Do you actually own your games? 🎮",
+        title: "Do you actually own your games?",
         platform: "youtube",
         video: "36F0LBfNlsQ",
         connection: "Nintendo's dispute with the Yuzu emulator illustrates the tension between digital ownership and technological restrictions. The DMCA restricts certain methods of bypassing technological protection measures, while emulation can also serve legitimate purposes such as game preservation.",
@@ -147,7 +147,7 @@ const lectures = [
     },
     {
         lecture: "Search and Seizure in the Digital Age",
-        title: "Can the police go through your phone? 📱",
+        title: "Can the police go through your phone?",
         platform: "youtube",
         video: "csNtBqaeTI4",
         connection: "Smartphones contain extensive information about our personal lives. In Riley v. California, the Supreme Court recognized that searching a smartphone differs significantly from searching ordinary physical possessions. Police generally need a warrant to search its digital contents following an arrest, subject to exceptions.",
@@ -201,7 +201,7 @@ const lectures = [
     },
     {
         lecture: "Innovation, Appliancization, Education and Knowledge",
-        title: "Do we still need universities? 🎓",
+        title: "Do we still need universities?",
         platform: "youtube",
         video: "VVVIatZYlHM",
         connection: "The use of ChatGPT for academic assignments illustrates the tension between technological convenience and genuine learning. AI can make knowledge more accessible, but it can also enable students to obtain answers without understanding them. This connects to appliancization and our dependence on tools whose underlying processes we may not understand.",
